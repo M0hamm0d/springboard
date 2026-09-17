@@ -103,7 +103,7 @@ export default {
 </script>
 
 <style scoped>
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600;700&display=swap");
 
 * {
   box-sizing: border-box;
@@ -115,7 +115,7 @@ export default {
   width: 100%;
   background-color: #ffffff;
   padding: 60px 24px 100px;
-  font-family: "Plus Jakarta Sans", sans-serif;
+  font-family: "DM Sans", "DM Sans Fallback", "DM Sans", system-ui, sans-serif;
 }
 
 .cta-container {
@@ -212,7 +212,7 @@ export default {
 }
 
 .btn {
-  font-family: "Plus Jakarta Sans", sans-serif;
+  font-family: "DM Sans", "DM Sans Fallback", "DM Sans", system-ui, sans-serif;
   font-size: 14px;
   font-weight: 700;
   padding: 14px 28px;

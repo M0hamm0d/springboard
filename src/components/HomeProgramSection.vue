@@ -1,5 +1,5 @@
 <template>
-  <section class="programmes-section">
+  <section id="programmes" class="programmes-section">
     <div class="programmes-container">
       <!-- Section Header -->
       <div v-reveal class="section-header">
@@ -36,7 +36,7 @@
           <a
             href="#"
             class="learn-more-link"
-            @click.prevent="openProgramme(prog.title)"
+            @click.prevent="openProgramme(prog)"
           >
             <span>Learn More</span>
             <svg
@@ -112,15 +112,16 @@ export default {
     };
   },
   methods: {
-    openProgramme(title) {
-      console.log("Navigate to programme details:", title);
+    openProgramme(prog) {
+      // Navigate to the programme's own page
+      this.$router.push(`/programmes/${prog.slug}`);
     },
   },
 };
 </script>
 
 <style scoped>
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@500;600;700&display=swap");
 
 * {
   box-sizing: border-box;
@@ -132,7 +133,7 @@ export default {
   width: 100%;
   background-color: #faf8f5;
   padding: 96px 24px 104px;
-  font-family: "Plus Jakarta Sans", sans-serif;
+  font-family: "DM Sans", "DM Sans Fallback", "DM Sans", system-ui, sans-serif;
   color: #1f2937;
 }
 
@@ -247,7 +248,7 @@ export default {
 }
 
 .programme-title {
-  font-family: "Plus Jakarta Sans", sans-serif;
+  font-family: "DM Sans", "DM Sans Fallback", "DM Sans", system-ui, sans-serif;
   font-size: 20px;
   font-weight: 700;
   color: #0a192f;
